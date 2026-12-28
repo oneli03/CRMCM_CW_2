@@ -5,7 +5,7 @@ and a random forest (MA20, EMA20, MA50, RSI). Both are compared with a baseline 
 A further experiment tests a forest that predicts the gap between the next price and EMA20.
 
 ## Contents
-- `msft_prediction.ipynb`: all code, charts and results
+- msft_prediction.ipynb: all code, charts and results
 - `data/msft_daily.csv`: the price data used (Yahoo Finance; see `data/extraction_date.txt`)
 - `outputs/`: saved figures and result tables
 - `requirements.txt`: package versions
