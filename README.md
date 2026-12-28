@@ -6,7 +6,7 @@ A further experiment tests a forest that predicts the gap between the next price
 
 ## Contents
 - CRMCM2_TaskA.ipynb: all code, charts and results
-- data/msft_daily.csv: the price data used (Yahoo Finance; see `data/extraction_date.txt`)
+- data/msft_daily.csv: the price data used (Yahoo Finance; see data/extraction_date.txt)
 - outputs/: saved figures and result tables
 - requirements.txt: package versions
 
