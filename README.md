@@ -43,7 +43,7 @@ MAE and RMSE are errors in dollars, so lower is better.
 
 | Item | Detail |
 |---|---|
-| Source | [Yahoo Finance](https://finance.yahoo.com/quote/MSFT/history/), downloaded with `yfinance` on 27 December 2026 |
+| Source | [Yahoo Finance](https://finance.yahoo.com/quote/MSFT/history/), downloaded with `yfinance` |
 | Price | Adjusted close, in US dollars |
 | Period | 4 January 2021 to 31 December 2025 |
 | Trading days | 1,255, with no missing prices or duplicate dates |
