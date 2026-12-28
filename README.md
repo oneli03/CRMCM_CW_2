@@ -10,8 +10,5 @@ A further experiment tests a forest that predicts the gap between the next price
 - `outputs/`: saved figures and result tables
 - `requirements.txt`: package versions
 
-## How to run
-1. `pip install -r requirements.txt jupyter`
-2. Open `msft_prediction.ipynb` and choose **Run All**.
 
 The notebook always uses the saved price file (local copy first, then the copy in this repository), so results are reproducible. Random seed: 42.
