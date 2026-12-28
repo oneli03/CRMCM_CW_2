@@ -25,7 +25,6 @@ Test period: 241 trading days, using indicators from 15 January to 30 December 2
 
 MAE and RMSE are errors in dollars, so lower is better.
 
-![Both models against the actual price](outputs/A7_comparison.png)
 
 ## Where to find each task
 
@@ -100,7 +99,6 @@ MA20 and MA50 are very closely related (correlation 0.989, VIF 46.4), so the sep
 
 **3. Changing the question reduced the error.** The follow-up forest predicts how far the next price will be from EMA20, then adds EMA20 back. This lets its predictions rise with the market.
 
-![Original and improved random forest](outputs/A7_improvement.png)
 
 **4. A high R² can mislead.** Linear regression scored 0.910, yet its RMSE was more than twice that of the simple rule.
 
